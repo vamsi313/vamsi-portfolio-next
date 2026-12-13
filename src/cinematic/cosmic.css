@@ -7478,9 +7478,9 @@ html[data-motion="off"] *::after {
   }
 }
 
-/* Section spacing already clears the floating navigation. */
+/* Anchor clearance follows the measured navigation height. */
 html {
-  scroll-padding-top: 0;
+  scroll-padding-top: var(--navigation-clearance, 112px);
 }
 .project-sector,
 .story-sector,
@@ -12745,4 +12745,37 @@ html {
   .about-sector-v4 .about-profile-baseline > span {
     font-size: 13px;
   }
+}
+
+
+/* Reading mode: navigation yields the viewport while moving down the page. */
+.site-header {
+  transition: transform 240ms cubic-bezier(.2, .7, .2, 1), opacity 180ms ease;
+}
+.site-header.is-reading {
+  transform: translateY(calc(-100% - 32px));
+  opacity: 0;
+}
+.site-header.is-reading .navigation,
+.site-header.is-reading .menu-toggle {
+  pointer-events: none;
+}
+.site-header.is-scrolled .navigation {
+  min-height: 62px;
+  background: #070b14f5;
+  box-shadow: 0 8px 28px #0003;
+}
+/* Do not stack old per-section offsets on top of the header clearance. */
+html {
+  scroll-padding-top: var(--navigation-clearance, 112px);
+}
+main > section[id],
+.anchor-alias {
+  scroll-margin-top: 0;
+}
+@media (max-width: 860px) {
+  .site-header.is-scrolled .navigation { min-height: 60px; }
+}
+@media (max-width: 600px) {
+  .site-header.is-scrolled .navigation { min-height: 56px; }
 }

@@ -13,8 +13,75 @@ const links = [
 export default function Header({ onReplay, motion = true, onToggleMotion }) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("home");
+  const [hidden, setHidden] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const headerRef = useRef(null);
   const menuRef = useRef(null);
   const toggleRef = useRef(null);
+  useEffect(() => {
+    const header = headerRef.current;
+    let previousY = Math.max(0, window.scrollY);
+    let travel = 0;
+    let direction = 0;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      // Clamp elastic overscroll so it cannot reverse the navigation direction.
+      const y = Math.max(
+        0,
+        Math.min(window.scrollY, document.documentElement.scrollHeight - window.innerHeight),
+      );
+      const delta = y - previousY;
+      previousY = y;
+      setScrolled(y > 80);
+      if (
+        open || y < 160 || header.querySelector(":focus-visible") ||
+        document.querySelector("dialog[open]")
+      ) {
+        setHidden(false);
+        travel = 0;
+        return;
+      }
+      if (Math.abs(delta) < 1) return;
+      const nextDirection = Math.sign(delta);
+      travel = nextDirection === direction
+        ? travel + Math.abs(delta)
+        : Math.abs(delta);
+      direction = nextDirection;
+      if (travel >= (direction > 0 ? 36 : 20)) {
+        setHidden(direction > 0);
+        travel = 0;
+      }
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener("scroll", schedule, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", schedule);
+      cancelAnimationFrame(frame);
+    };
+  }, [open]);
+  useEffect(() => {
+    const header = headerRef.current;
+    const measure = () => {
+      const top = parseFloat(getComputedStyle(header).top) || 0;
+      document.documentElement.style.setProperty(
+        "--navigation-clearance",
+        `${Math.ceil(header.offsetHeight + top + 18)}px`,
+      );
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(header);
+    window.addEventListener("resize", measure);
+    measure();
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", measure);
+      document.documentElement.style.removeProperty("--navigation-clearance");
+    };
+  }, []);
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) =>
@@ -69,7 +136,11 @@ export default function Header({ onReplay, motion = true, onToggleMotion }) {
     };
   }, [open]);
   return (
-    <header className="site-header">
+    <header
+      className={`site-header${scrolled ? " is-scrolled" : ""}${hidden && !open ? " is-reading" : ""}`}
+      ref={headerRef}
+      onFocusCapture={() => setHidden(false)}
+    >
       <nav className="navigation" aria-label="Main navigation">
         <a
           className="brand"
