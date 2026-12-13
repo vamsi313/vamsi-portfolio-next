@@ -3,7 +3,7 @@
 ## Active visuals
 
 - `portrait-original.webp` is a deterministic resized WebP conversion of the user's supplied `vamsi-krishna.png`. No AI redrawing or generated cutout.
-- `iq-plus-plus-original.jpg` is the original user-supplied IQ++ mark. The clean source was obtained from their repository at `frontend/src/assets/iq_logo.jpg`; it is contained without cropping.
+- `src/assets/iq-plus-plus-logo.jpg` is a byte-identical copy of the original user-supplied IQ++ mark, originally obtained from `frontend/src/assets/iq_logo.jpg` in their repository. It is imported into React so Vite verifies and emits a versioned image URL. It is displayed completely with object-fit: contain. The public copy is retained for existing links.
 - The original portrait is the main hero visual and is repeated in Education and the small hero badge. The redesigned Who am I section uses CSS/SVG identity artwork and a clickable Stories by Bobby logo instead of stacked photographs. The older supplied developer illustration remains available as an unused asset. The previous Three.js sculpture is retired.
 - CreativeStudio uses CSS illustrations to describe video editing, 2D and 3D animation. These are interactive visual studies, not published client work.
 - The Instagram URL and 5K+ follower figure were supplied directly by the owner; no additional reach or engagement figures are invented.

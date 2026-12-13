@@ -1,5 +1,6 @@
 import React, { useId, useState } from "react";
 import { Arrow, Icon } from "../components/Primitives.jsx";
+import iqPlusPlusLogo from "../assets/iq-plus-plus-logo.jpg";
 
 function PreviewChrome({ name, status, children, className = "" }) {
   return (
@@ -359,10 +360,11 @@ function IQPreview() {
       <div className="iq-interface">
         <div className="iq-brand-panel">
           <img
-            src="/assets/iq-plus-plus-original.jpg"
-            alt="Original IQ++ logo — 1% Better Every Day"
+            src={iqPlusPlusLogo}
+            alt="IQ++ — 1% Better Every Day"
             width="640"
             height="640"
+            decoding="async"
           />
           <span>
             <Icon name="fab fa-telegram" /> TELEGRAM-FIRST LEARNING

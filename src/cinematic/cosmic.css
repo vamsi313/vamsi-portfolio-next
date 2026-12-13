@@ -12232,3 +12232,6 @@ html {
     font-size: 13px;
   }
 }
+
+/* Preserve the complete supplied IQ++ artwork and stable space while it loads. */
+.iq-brand-panel>img{display:block;aspect-ratio:1;object-fit:contain;border-radius:14px;background:#000;flex-shrink:0}
