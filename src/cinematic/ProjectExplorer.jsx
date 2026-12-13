@@ -4,9 +4,9 @@ import { Arrow, ExternalLink, Icon } from "../components/Primitives.jsx";
 import ProductPreview from "./ProductPreviews.jsx";
 
 const order = [
+  "iq-plus-plus",
   "japa-track",
   "yatra-guard",
-  "iq-plus-plus",
   "campusfind",
   "career-gateway",
   "quicklink",

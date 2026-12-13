@@ -7,7 +7,9 @@
 - The original portrait is the main hero visual and is repeated in Education and the small hero badge. The Who am I section switches between the supplied developer-at-the-computer illustration and the clickable Stories by Bobby logo. The developer illustration is imported from src/assets/developer-at-computer.png so Vite emits a versioned image URL. The previous Three.js sculpture is retired.
 - CreativeStudio uses CSS illustrations to describe video editing, 2D and 3D animation. These are interactive visual studies, not published client work.
 - The Instagram URL and 5K+ follower figure were supplied directly by the owner; no additional reach or engagement figures are invented.
-- All seven project interfaces use React, CSS and SVG in `ProductPreviews.jsx`. Their sample data, maps, inventory and paths are demonstrations, not product screenshots or live records.
+- Japa Track uses the exact dashboard screenshot supplied by the owner (`codex-clipboard-c327fcbb-732f-446f-9798-aa565a347aa2.png`), bundled as `src/assets/project-visuals/japa-dashboard.png`. It is shown uncropped with an expand link. Figures belong to the captured view, not live portfolio telemetry.
+- YatraGuard uses destination photographs already in the owner's YATRA-GUARD-SIH repository (`assets/images/tirumala.jpg` and `assets/images/varanasi.jpg`). They are bundled unchanged in `src/assets/project-visuals/`. The feature selector explains prototype workflows; it does not display simulated safety readings or imply that the photos are application screenshots. The repository's `prayagraj.png` was not used because its content depicts Varanasi rather than Prayagraj.
+- The remaining five project interfaces use React, CSS and SVG in `ProductPreviews.jsx`. Their sample data, inventory and paths are demonstrations, not product screenshots or live records. IQ++ opens first; Japa Track is second, followed by YatraGuard.
 - Fonts, icons and licenses are bundled locally, without external font/icon CDNs.
 
 All former generated covers and the generated portrait cutout were moved to ignored `.versions/editorial-v1/retired-assets/`, outside `public/` and the production bundle.

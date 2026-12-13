@@ -254,7 +254,7 @@ export default function CosmicPortfolio() {
   const [introDuration, setIntroDuration] = useState(null);
   const [motion, setMotion] = useState(initialMotion),
     [intro, setIntro] = useState(shouldShowIntro),
-    [activeProject, setActiveProject] = useState("japa-track");
+    [activeProject, setActiveProject] = useState("iq-plus-plus");
   const mainRef = useRef(null);
   useCinematicScroll(motion, intro);
   const finishIntro = useCallback((result) => {

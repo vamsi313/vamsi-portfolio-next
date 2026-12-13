@@ -83,7 +83,7 @@ export const projects = [
       "React Context",
       "Gemini integration",
     ],
-    note: "The project’s objective is to support safer pilgrimage and stampede-risk prevention. The current portfolio interface uses simulated destination and crowd data; it does not claim validated prediction, operational deployment, or guaranteed incident prevention.",
+    note: "The project’s objective is to support safer pilgrimage and stampede-risk prevention. The application prototype explores simulated crowd data; it does not claim validated prediction, operational deployment, or guaranteed incident prevention.",
   },
   {
     id: "japa-track",
@@ -112,7 +112,7 @@ export const projects = [
       "Recharts views",
       "PDF reporting",
     ],
-    note: "Built for ISKCON Vijayawada / Hare Krishna Gokula Kshetram’s Hari Nama Japa Yagna. The interactive portfolio preview uses illustrative trends and displays no personal participant records. The 100-crore figure is the campaign goal, not a claimed achievement.",
+    note: "Built for ISKCON Vijayawada / Hare Krishna Gokula Kshetram’s Hari Nama Japa Yagna. The portfolio shows an owner-provided dashboard screenshot; its figures reflect the captured view. The 100-crore figure is the campaign goal, not a claimed achievement.",
   },
   {
     id: "career-gateway",
