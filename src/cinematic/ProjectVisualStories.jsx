@@ -62,13 +62,7 @@ export function ProjectArtwork({ projectId }) {
       className="product-preview project-artwork"
       style={{ "--artwork-accent": artwork.accent }}
     >
-      <a
-        className="project-artwork-image"
-        href={artwork.image}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`View full ${artwork.title} project image in a new tab`}
-      >
+      <div className="project-artwork-image">
         <img
           src={artwork.image}
           alt={artwork.alt}
@@ -76,12 +70,9 @@ export function ProjectArtwork({ projectId }) {
           height="887"
           decoding="async"
         />
-      </a>
+      </div>
       <figcaption className="project-artwork-caption">
         <div><span>{artwork.title}</span><p>{artwork.caption}</p></div>
-        <a href={artwork.image} target="_blank" rel="noopener noreferrer">
-          <Icon name="fas fa-expand" /> View full image <Arrow diagonal />
-        </a>
       </figcaption>
     </figure>
   );

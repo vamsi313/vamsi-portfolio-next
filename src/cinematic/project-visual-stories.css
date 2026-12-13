@@ -50,27 +50,7 @@
 }
 .project-artwork-caption > div > span { color: #edf2ff; font-size: 15px; font-weight: 600; }
 .project-artwork-caption p { margin: 3px 0 0; color: #99aac5; font-size: 12px; }
-.project-artwork-caption > a {
-  display: inline-flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: 10px;
-  min-height: 42px;
-  padding: 9px 13px;
-  border: 1px solid #b5c8f02c;
-  border-radius: 7px;
-  color: #dce7fa;
-  font-size: 12px;
-  transition: border-color .2s, background .2s;
-}
-.project-artwork-caption > a:hover {
-  border-color: var(--artwork-accent);
-  background: #c1d1ff0b;
-}
-.project-artwork-caption > a svg { height: 14px; width: 14px; }
-.project-artwork a:focus-visible { outline: 2px solid var(--artwork-accent); outline-offset: -4px; }
 @media (max-width: 600px) {
   .project-artwork-caption { align-items: stretch; flex-direction: column; gap: 14px; padding: 17px; }
-  .project-artwork-caption > a { justify-content: center; min-height: 44px; font-size: 13px; }
   .project-artwork-caption > div > span { font-size: 16px; }
 }
