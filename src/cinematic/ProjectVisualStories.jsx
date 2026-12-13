@@ -4,6 +4,7 @@ import japaDashboard from "../assets/project-visuals/japa-dashboard.png";
 import yatraCover from "../assets/project-visuals/yatraguard-cover.png";
 import campusCover from "../assets/project-visuals/campusfind-cover.png";
 import careerCover from "../assets/project-visuals/career-gateway-cover.png";
+import quickLinkCover from "../assets/project-visuals/quicklink-cover.png";
 import "./project-visual-stories.css";
 
 export function JapaPreview() {
@@ -32,6 +33,13 @@ export function JapaPreview() {
 }
 
 const projectArtwork = {
+  quicklink: {
+    image: quickLinkCover,
+    title: "QuickLink",
+    caption: "URL shortening & link management",
+    accent: "#b28aff",
+    alt: "QuickLink project artwork with the headline Long story. Short link., a URL-shortening interface on a laptop, and Spring Boot, React and Redis branding",
+  },
   "yatra-guard": {
     image: yatraCover,
     title: "YatraGuard",

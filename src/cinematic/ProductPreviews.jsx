@@ -126,78 +126,6 @@ const campusItems = [
     icon: "fa-headphones",
   },
 ];
-function QuickLinkPreview() {
-  const [value, setValue] = useState(
-      "https://example.com/a/very/long/project-link",
-    ),
-    [result, setResult] = useState(""),
-    [error, setError] = useState("");
-  function shorten(event) {
-    event.preventDefault();
-    try {
-      const url = new URL(value);
-      if (!["https:", "http:"].includes(url.protocol)) throw new Error();
-      let hash = 2166136261;
-      for (const c of url.href) {
-        hash ^= c.charCodeAt(0);
-        hash = Math.imul(hash, 16777619);
-      }
-      setResult(`/r/${(hash >>> 0).toString(36)}`);
-      setError("");
-    } catch {
-      setError("Enter a valid http or https URL.");
-      setResult("");
-    }
-  }
-  return (
-    <PreviewChrome
-      name="QUICKLINK"
-      status="LOCAL INTERACTIVE DEMO"
-      className="quicklink-preview"
-    >
-      <div className="link-orbit" aria-hidden="true">
-        <Icon name="fas fa-link" />
-        <i />
-        <i />
-      </div>
-      <span className="product-kicker">LESS LINK. MORE POSSIBILITY.</span>
-      <h4>
-        Long story.
-        <br />
-        <span>Short link.</span>
-      </h4>
-      <form onSubmit={shorten}>
-        <label>
-          <span className="sr-only">URL for the local QuickLink preview</span>
-          <input
-            value={value}
-            onChange={(event) => setValue(event.target.value)}
-            inputMode="url"
-            required
-          />
-        </label>
-        <button type="submit" aria-label="Generate a sample short path">
-          <Arrow />
-        </button>
-      </form>
-      <div className="short-result" role="status">
-        {error ||
-          (result ? (
-            <>
-              <span>EXAMPLE SHORT PATH</span>
-              <strong>{result}</strong>
-              <small>Preview only. No URL is sent or stored.</small>
-            </>
-          ) : (
-            <span>
-              Try the shortening interaction. Everything stays in this preview.
-            </span>
-          ))}
-      </div>
-    </PreviewChrome>
-  );
-}
-
 function ReviewPreview() {
   const [step, setStep] = useState(0);
   const stages = [
@@ -267,13 +195,12 @@ function ReviewPreview() {
 }
 
 export default function ProductPreview({ projectId }) {
-  if (["yatra-guard", "campusfind", "career-gateway"].includes(projectId)) {
+  if (["yatra-guard", "campusfind", "career-gateway", "quicklink"].includes(projectId)) {
     return <ProjectArtwork key={projectId} projectId={projectId} />;
   }
   const previews = {
     "japa-track": JapaPreview,
     "iq-plus-plus": IQPreview,
-    quicklink: QuickLinkPreview,
     reviewshield: ReviewPreview,
   };
   const Component = previews[projectId] || IQPreview;
