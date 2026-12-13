@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Arrow, Icon } from "../components/Primitives.jsx";
-import { JapaPreview, YatraPreview } from "./ProjectVisualStories.jsx";
+import { JapaPreview, ProjectArtwork } from "./ProjectVisualStories.jsx";
 import iqPlusPlusLogo from "../assets/iq-plus-plus-logo.jpg";
 
 function PreviewChrome({ name, status, children, className = "" }) {
@@ -126,192 +126,6 @@ const campusItems = [
     icon: "fa-headphones",
   },
 ];
-function CampusPreview() {
-  const [filter, setFilter] = useState("All items"),
-    [search, setSearch] = useState(""),
-    [selected, setSelected] = useState(null);
-  const visible = campusItems.filter(
-    (item) =>
-      (filter === "All items" || item.type === filter) &&
-      `${item.name} ${item.category} ${item.location}`
-        .toLowerCase()
-        .includes(search.toLowerCase()),
-  );
-  return (
-    <PreviewChrome
-      name="CAMPUSFIND"
-      status="TRY SEARCH & FILTERS"
-      className="campus-preview"
-    >
-      <div className="campus-top">
-        <span>
-          <Icon name="fas fa-location-dot" /> CampusFind
-        </span>
-        <b>LOST ON CAMPUS. FOUND TOGETHER.</b>
-      </div>
-      <div className="campus-intro">
-        <h4>
-          Your things have a way
-          <br />
-          of finding their way back.
-        </h4>
-        <label className="campus-search">
-          <Icon name="fas fa-magnifying-glass" />
-          <input
-            aria-label="Search sample CampusFind items"
-            value={search}
-            onChange={(event) => setSearch(event.target.value)}
-            placeholder="Try ‘library’ or ‘keys’"
-          />
-        </label>
-      </div>
-      <div
-        className="preview-tabs"
-        role="group"
-        aria-label="CampusFind sample item filters"
-      >
-        {["All items", "Lost", "Found"].map((item) => (
-          <button
-            key={item}
-            aria-pressed={filter === item}
-            className={filter === item ? "active" : ""}
-            onClick={() => setFilter(item)}
-          >
-            {item}
-          </button>
-        ))}
-      </div>
-      <div className="campus-item-grid">
-        {visible.map((item) => (
-          <button
-            key={item.id}
-            className={`campus-item${selected === item.id ? " selected" : ""}`}
-            onClick={() => setSelected(item.id)}
-          >
-            <span className="campus-item-icon">
-              <Icon name={`fas ${item.icon}`} />
-            </span>
-            <span className={`item-state ${item.type.toLowerCase()}`}>
-              {item.type}
-            </span>
-            <strong>{item.name}</strong>
-            <small>
-              <Icon name="fas fa-location-dot" /> {item.location}
-            </small>
-          </button>
-        ))}
-        {!visible.length && (
-          <p className="empty-preview">
-            No sample items match. Try another search.
-          </p>
-        )}
-      </div>
-      <p className="preview-disclaimer" role="status">
-        {selected
-          ? "Matching considers category, location, and description words. Students confirm ownership."
-          : "Sample items for this interactive preview. No actual lost-property reports are displayed."}
-      </p>
-    </PreviewChrome>
-  );
-}
-
-function CareerPreview() {
-  const [interest, setInterest] = useState("Java");
-  const roles = {
-    Java: [
-      "Backend engineering",
-      "Spring Boot",
-      "REST APIs",
-      "Database design",
-    ],
-    React: [
-      "Frontend engineering",
-      "Component design",
-      "State management",
-      "Web interfaces",
-    ],
-    Python: [
-      "AI & data exploration",
-      "Data preparation",
-      "Python tooling",
-      "Model fundamentals",
-    ],
-  };
-  return (
-    <PreviewChrome
-      name="CAREER GATEWAY"
-      status="EXPLORE THE INTERFACE"
-      className="career-preview"
-    >
-      <div className="career-sidebar">
-        <span className="career-symbol">
-          C<span>G</span>
-        </span>
-        <span className="active">
-          <Icon name="fas fa-compass" />
-        </span>
-        <span>
-          <Icon name="fas fa-layer-group" />
-        </span>
-        <span>
-          <Icon name="fas fa-book-open" />
-        </span>
-      </div>
-      <div className="career-main">
-        <div className="product-kicker">A DIRECTION THAT STARTS WITH YOU</div>
-        <h4>
-          Curiosity today.
-          <br />
-          Possibilities tomorrow.
-        </h4>
-        <p>Select an interest to explore a sample learning direction.</p>
-        <div
-          className="career-interests"
-          role="group"
-          aria-label="Career Gateway sample interests"
-        >
-          {Object.keys(roles).map((name) => (
-            <button
-              key={name}
-              aria-pressed={interest === name}
-              className={interest === name ? "active" : ""}
-              onClick={() => setInterest(name)}
-            >
-              <Icon
-                name={
-                  name === "Java"
-                    ? "fab fa-java"
-                    : name === "React"
-                      ? "fab fa-react"
-                      : "fab fa-python"
-                }
-              />
-              {name}
-            </button>
-          ))}
-        </div>
-        <div className="career-path" key={interest}>
-          <span>EXAMPLE EXPLORATION PATH</span>
-          <h5>
-            {roles[interest][0]} <Arrow diagonal />
-          </h5>
-          <div>
-            {roles[interest].slice(1).map((step, i) => (
-              <span key={step}>
-                <b>0{i + 1}</b>
-                {step}
-              </span>
-            ))}
-          </div>
-        </div>
-        <p className="preview-disclaimer">
-          Interface demonstration, not a personalized career recommendation.
-        </p>
-      </div>
-    </PreviewChrome>
-  );
-}
-
 function QuickLinkPreview() {
   const [value, setValue] = useState(
       "https://example.com/a/very/long/project-link",
@@ -453,15 +267,15 @@ function ReviewPreview() {
 }
 
 export default function ProductPreview({ projectId }) {
+  if (["yatra-guard", "campusfind", "career-gateway"].includes(projectId)) {
+    return <ProjectArtwork key={projectId} projectId={projectId} />;
+  }
   const previews = {
     "japa-track": JapaPreview,
-    "yatra-guard": YatraPreview,
     "iq-plus-plus": IQPreview,
-    campusfind: CampusPreview,
-    "career-gateway": CareerPreview,
     quicklink: QuickLinkPreview,
     reviewshield: ReviewPreview,
   };
-  const Component = previews[projectId] || CareerPreview;
+  const Component = previews[projectId] || IQPreview;
   return <Component key={projectId} />;
 }

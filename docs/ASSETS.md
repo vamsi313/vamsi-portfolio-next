@@ -8,8 +8,8 @@
 - CreativeStudio uses CSS illustrations to describe video editing, 2D and 3D animation. These are interactive visual studies, not published client work.
 - The Instagram URL and 5K+ follower figure were supplied directly by the owner; no additional reach or engagement figures are invented.
 - Japa Track uses the exact dashboard screenshot supplied by the owner (`codex-clipboard-c327fcbb-732f-446f-9798-aa565a347aa2.png`), bundled as `src/assets/project-visuals/japa-dashboard.png`. It is shown uncropped with an expand link. Figures belong to the captured view, not live portfolio telemetry.
-- YatraGuard uses destination photographs already in the owner's YATRA-GUARD-SIH repository (`assets/images/tirumala.jpg` and `assets/images/varanasi.jpg`). They are bundled unchanged in `src/assets/project-visuals/`. The feature selector explains prototype workflows; it does not display simulated safety readings or imply that the photos are application screenshots. The repository's `prayagraj.png` was not used because its content depicts Varanasi rather than Prayagraj.
-- The remaining five project interfaces use React, CSS and SVG in `ProductPreviews.jsx`. Their sample data, inventory and paths are demonstrations, not product screenshots or live records. IQ++ opens first; Japa Track is second, followed by YatraGuard.
+- YatraGuard, CampusFind and Career Gateway use the three exact project artwork files supplied by the owner on December 13, 2026. Sources respectively end in `bf0b69ec-29c8-4ac7-bf9c-a0ee3a6044a6.png`, `c86e2fea-b1b9-4d1c-b153-b28378e52223.png` and `ebf14adf-a348-410f-9370-de2cfe6664f2.png`. Byte-identical copies are bundled under `src/assets/project-visuals/` as `yatraguard-cover.png`, `campusfind-cover.png`, and `career-gateway-cover.png`. Each complete 2:1 composition scales responsively without cropping, overlays, or image distortion, and has a full-image link. These are supplied promotional concepts rather than live telemetry or application screenshots.
+- IQ++, QuickLink and ReviewShield retain their interactive React/CSS/SVG previews. Their sample data and workflows are demonstrations rather than live records. IQ++ still opens first; Japa Track is second, followed by YatraGuard.
 - Fonts, icons and licenses are bundled locally, without external font/icon CDNs.
 
 All former generated covers and the generated portrait cutout were moved to ignored `.versions/editorial-v1/retired-assets/`, outside `public/` and the production bundle.
@@ -22,7 +22,7 @@ Descriptions were checked against the owner's GitHub README files, source compon
 - **YatraGuard:** the user identifies Tirumala and Kumbh Mela crowd-management/stampede-risk use cases. The YATRA-GUARD-SIH README describes Expo/React Native pilgrim and authority modes, simulated crowd telemetry, route alternatives, family coordination, SOS and Gemini assistance. Preventive crowd coordination is design intent; prototype status is explicit.
 - **IQ++:** README and Home.jsx establish Telegram-based daily brain-teasers, math puzzles and coding practice, with protected React routes, Flask and PostgreSQL.
 - **CampusFind:** README describes secured Spring Boot/React/PostgreSQL reports, transparent category/location/description matching, notifications and resolved posts. Matching is accurately called rule-based.
-- **Career Gateway:** source supports student career exploration, skills/interests, resources and React/Spring Boot workflows. The embedded learning paths are illustrative.
+- **Career Gateway:** source supports student career exploration, skills/interests, resources and React/Spring Boot workflows. The supplied artwork illustrates a career-learning concept.
 - **QuickLink:** Java/Spring Boot URL shortening with persistence and caching. Its embedded deterministic path is local, not a hosted redirect.
 - **ReviewShield AI:** ongoing NLP classification exploration. The preview explains a workflow without model accuracy or inference claims.
 
