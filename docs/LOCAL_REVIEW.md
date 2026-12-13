@@ -38,3 +38,7 @@ The old stacked About images have been replaced with a switchable developer/crea
 Navigation now says Work / Projects. The credential heading reads Certifications / Learning, validated. Phone, resume and message actions are large interactive cards; the message form still expands and closes. Contact labels and card bounds were checked at 1024, 640, 390 and 320px without text or page overflow. Decorative hover shine remains intentionally clipped to each card.
 
 The footer uses a full Vamsi Krishna wordmark, four large platform cards with brand icons, animated ambient lighting, pointer glow, intro replay, motion controls and the IST clock. Desktop and mobile layouts, replay/skip and motion controls were exercised; no application errors were logged during the final checks. The original parent project's tracked and staged diffs remain clean. Nothing has been pushed or deployed.
+
+## About readability and developer illustration
+
+Restored the supplied developer-at-a-computer artwork inside Developer mode while retaining the animated Instagram logo and link in Creator mode. About body text is 17–18px on desktop and 15–16px on phones. Process notes, university details and the resume action were enlarged, with a clearly bordered resume button. Mode controls, card captions, skill tags and identity details were enlarged too. Text size, both modes and absence of page overflow were checked at 1024, 768, 390 and 320px. Both original uploaded images loaded successfully and the Creator link remained correct.

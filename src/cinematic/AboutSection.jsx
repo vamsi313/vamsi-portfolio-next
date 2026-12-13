@@ -1,6 +1,7 @@
 import React, { useRef, useState } from "react";
 import { Arrow, ExternalLink, Icon } from "../components/Primitives.jsx";
 import { profile } from "../data.js";
+import developerAtComputer from "../assets/developer-at-computer.png";
 
 const identities = {
   developer: {
@@ -91,7 +92,7 @@ function IdentityCanvas() {
       <div className="identity-pointer-light" aria-hidden="true" />
       <div className="identity-topbar">
         <span>
-          <i /> VAMSI / A WORK IN PROGRESS
+          <i /> VAMSI / CODE × CREATIVITY
         </span>
         <span>01 — ∞</span>
       </div>
@@ -115,53 +116,20 @@ function IdentityCanvas() {
           <Icon name="fas fa-clapperboard" /> The creator <Arrow diagonal />
         </button>
       </div>
-      <div
-        className="identity-artwork"
-        aria-hidden={mode === "developer" ? true : undefined}
-        key={mode}
-      >
+      <div className="identity-artwork" key={mode}>
         {mode === "developer" ? (
-          <>
-            <svg className="identity-circuit" viewBox="0 0 420 270">
-              <g>
-                <path d="M-20 70H100L135 105H195M-10 200H82L122 160H200M440 65H320L280 105H225M440 205H340L294 160H220M210 -10V70M210 260V185" />
-                <path
-                  className="identity-data-stream"
-                  d="M-20 70H100L135 105H195M440 205H340L294 160H220M210 -10V70"
-                />
-              </g>
-              <g>
-                {[
-                  [100, 70],
-                  [82, 200],
-                  [320, 65],
-                  [340, 205],
-                  [210, 40],
-                  [210, 220],
-                ].map(([x, y], index) => (
-                  <circle key={index} cx={x} cy={y} r="3" />
-                ))}
-              </g>
-            </svg>
-            <div className="identity-bracket bracket-left">&#123;</div>
-            <div className="identity-bracket bracket-right">&#125;</div>
-            <div className="identity-code-lines">
-              <i />
-              <i />
-              <i />
-            </div>
-          </>
+          <div className="identity-developer-scene">
+            <span className="identity-developer-glow" aria-hidden="true" />
+            <img
+              src={developerAtComputer}
+              alt="Developer working at a desk with two code monitors"
+              width="605"
+              height="536"
+              decoding="async"
+            />
+          </div>
         ) : (
           <CreatorPortal />
-        )}
-        {mode === "developer" && (
-          <>
-            <span className="identity-giant-word">
-              {identity.word}
-              <span>.</span>
-            </span>
-            <span className="identity-art-caption">{identity.detail}</span>
-          </>
         )}
       </div>
       <div className="identity-caption" role="status">
