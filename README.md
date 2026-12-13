@@ -2,6 +2,8 @@
 
 Vamsi Krishna Gajjela’s React portfolio: full-stack development, AI exploration and visual storytelling. This redesigned version is maintained independently from the original portfolio.
 
+Live website: https://vamsi-portfolio-next.vercel.app/
+
 Repository: https://github.com/vamsi313/vamsi-portfolio-next
 
 ## Run locally
@@ -62,4 +64,4 @@ Locally bundled Manrope and Space Grotesk use SIL OFL; Font Awesome Free licensi
 
 ## Publishing
 
-This repository is the redesigned portfolio. Import it as its own Vercel project with the Vite preset, npm ci, npm run build and dist output. Keep the original vamsi-portfolio repository and Vercel project independent. Local archives, research, dependencies and environment files are excluded from version control.
+This repository is connected to the separate vamsi-portfolio-next Vercel project. Pushing to the production branch codex/portfolio-next automatically deploys it. The Vite build uses Node.js 22, npm ci, npm run build and dist output. Keep the original vamsi-portfolio repository and Vercel project independent. Local archives, research, dependencies and environment files are excluded from version control.
