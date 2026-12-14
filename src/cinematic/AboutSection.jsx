@@ -1,71 +1,15 @@
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import { Arrow, ExternalLink, Icon } from "../components/Primitives.jsx";
 import { profile } from "../data.js";
 import developerAtComputer from "../assets/developer-at-computer.png";
 
-const identities = {
-  developer: {
-    word: "BUILD",
-    caption: "From a real problem to a working system.",
-    detail: "BACKEND LOGIC. THOUGHTFUL INTERFACES. INTELLIGENT WORKFLOWS.",
-    tags: ["Java / Spring Boot", "React", "AI / ML / Agents"],
-  },
-  creator: {
-    word: "CREATE",
-    caption: "From a passing thought to a story that stays.",
-    detail: "PACING. PERSPECTIVE. A LITTLE IMAGINATION.",
-    tags: ["Video editing", "2D & 3D animation", "Visual storytelling"],
-  },
+const developerIdentity = {
+  caption: "From a real problem to a working system.",
+  tags: ["Java / Spring Boot", "React", "AI / ML / Agents"],
 };
 
-function CreatorPortal() {
-  return (
-    <ExternalLink
-      className="identity-instagram-portal"
-      href="https://www.instagram.com/stories_by_bobby/"
-      aria-label="Open stories_by_bobby on Instagram"
-    >
-      <span className="identity-portal-visual">
-        <span className="identity-portal-aura" aria-hidden="true" />
-        <span
-          className="identity-portal-orbit portal-orbit-outer"
-          aria-hidden="true"
-        >
-          <i />
-          <i />
-        </span>
-        <span
-          className="identity-portal-orbit portal-orbit-inner"
-          aria-hidden="true"
-        >
-          <i />
-        </span>
-        <span className="identity-portal-logo">
-          <img
-            src="/assets/stories-by-bobby-profile.png"
-            alt="Stories by Bobby — Vamsi's creative page"
-            width="786"
-            height="822"
-          />
-        </span>
-        <span className="identity-portal-badge" aria-hidden="true">
-          <Icon name="fab fa-instagram" />
-        </span>
-      </span>
-      <span className="identity-portal-action">
-        Open Instagram <Arrow diagonal />
-      </span>
-      <span className="identity-portal-handle">
-        @stories_by_bobby <b>·</b> 5K+ followers
-      </span>
-    </ExternalLink>
-  );
-}
-
 function IdentityCanvas() {
-  const [mode, setMode] = useState("developer");
   const ref = useRef(null);
-  const identity = identities[mode];
   function follow(event) {
     if (
       event.pointerType !== "mouse" ||
@@ -84,7 +28,7 @@ function IdentityCanvas() {
   }
   return (
     <div
-      className={`identity-canvas identity-${mode}`}
+      className="identity-canvas identity-developer"
       ref={ref}
       onPointerMove={follow}
     >
@@ -92,50 +36,29 @@ function IdentityCanvas() {
       <div className="identity-pointer-light" aria-hidden="true" />
       <div className="identity-topbar">
         <span>
-          <i /> VAMSI / CODE × CREATIVITY
+          <i /> VAMSI / BUILT WITH INTENTION
         </span>
         <span>01 — ∞</span>
       </div>
-      <div
-        className="identity-mode-switch"
-        role="group"
-        aria-label="Explore my developer and creator sides"
-      >
-        <button
-          className={mode === "developer" ? "active" : ""}
-          aria-pressed={mode === "developer"}
-          onClick={() => setMode("developer")}
-        >
-          <Icon name="fas fa-code" /> The developer <Arrow diagonal />
-        </button>
-        <button
-          className={mode === "creator" ? "active" : ""}
-          aria-pressed={mode === "creator"}
-          onClick={() => setMode("creator")}
-        >
-          <Icon name="fas fa-clapperboard" /> The creator <Arrow diagonal />
-        </button>
+      <div className="identity-developer-heading">
+        <Icon name="fas fa-code" /> The developer
       </div>
-      <div className="identity-artwork" key={mode}>
-        {mode === "developer" ? (
-          <div className="identity-developer-scene">
-            <span className="identity-developer-glow" aria-hidden="true" />
-            <img
-              src={developerAtComputer}
-              alt="Developer working at a desk with two code monitors"
-              width="605"
-              height="536"
-              decoding="async"
-            />
-          </div>
-        ) : (
-          <CreatorPortal />
-        )}
+      <div className="identity-artwork">
+        <div className="identity-developer-scene">
+          <span className="identity-developer-glow" aria-hidden="true" />
+          <img
+            src={developerAtComputer}
+            alt="Developer working at a desk with two code monitors"
+            width="605"
+            height="536"
+            decoding="async"
+          />
+        </div>
       </div>
-      <div className="identity-caption" role="status">
-        <p>{identity.caption}</p>
+      <div className="identity-caption">
+        <p>{developerIdentity.caption}</p>
         <div>
-          {identity.tags.map((tag) => (
+          {developerIdentity.tags.map((tag) => (
             <span key={tag}>{tag}</span>
           ))}
         </div>

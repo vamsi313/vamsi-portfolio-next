@@ -29,7 +29,7 @@ Production preview: http://127.0.0.1:4174/. Both local servers bind to localhost
 - Five personal highlights include Content Creator with the owner-provided 5K+ Instagram following.
 - Seven projects with working React demonstrations, keyboard-navigable tabs, category filters and detailed case-study dialogs.
 - Japa Track university/period filters; YatraGuard destination/route layers; IQ++ logic challenge; CampusFind search/filters; Career Gateway learning directions; QuickLink local sample paths; ReviewShield workflow exploration.
-- Who am I biography with a switchable developer/creator identity card and animated Instagram logo link; Education retains the original portrait. Experience, certifications, coding profiles, resume view/download and a validated email-draft form are preserved.
+- Who am I biography with a developer identity card; Education retains the original portrait. Experience, certifications, coding profiles, resume view/download and a validated email-draft form are preserved.
 - Creative section for video editing, 2D and 3D animation, and @stories_by_bobby with 5K+ followers (provided by the owner).
 - Motion toggle, OS reduced-motion support, focus management, skip link and native modal dialogs. Hero and creative motion use CSS, without a WebGL dependency.
 
@@ -47,7 +47,7 @@ The contact form prepares a draft in the visitor's mail application for them to 
 | `src/cinematic/ProductPreviews.jsx`    | Interactive React/CSS/SVG interfaces         |
 | `src/cinematic/SkillConstellation.jsx` | Interactive toolkit                          |
 | `src/cinematic/DetailsAndContact.jsx` | Education, certifications and contact action cards |
-| `src/cinematic/AboutSection.jsx` | Developer/creator identity and Instagram invitation |
+| `src/cinematic/AboutSection.jsx` | Developer identity card and biography |
 | `src/cinematic/PortfolioFooter.jsx` | Full-name signature, large brand links and controls |
 | `src/cinematic/cosmic.css`             | Visual system and responsive layouts         |
 | `src/projects.js`                      | Context, architecture and project links      |
