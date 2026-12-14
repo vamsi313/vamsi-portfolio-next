@@ -93,11 +93,11 @@ export default function AboutSection() {
             <h2 id="story-title">
               I think in systems.
               <br />
-              <span>I find stories everywhere.</span>
+              <span>I build with purpose.</span>
             </h2>
             <p>
-              Computer science on one side.
-              <br />A creative streak on the other.
+              Turning complex problems into useful software with Java, Spring
+              Boot, React, and AI.
             </p>
           </div>
         </div>
@@ -107,12 +107,12 @@ export default function AboutSection() {
           </div>
           <div className="about-narrative" data-cinema-reveal>
             <span className="about-small-heading">
-              A DEVELOPER'S MIND. A CREATOR'S EYE.
+              SOFTWARE. SYSTEMS. CONTINUOUS LEARNING.
             </span>
             <h3>
-              Different ways to create.
+              Strong foundations.
               <br />
-              The same curiosity.
+              Practical solutions.
             </h3>
             <p className="about-bio-primary">
               I'm a Computer Science and Engineering undergraduate at KL
