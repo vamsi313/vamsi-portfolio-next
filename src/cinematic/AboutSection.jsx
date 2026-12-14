@@ -225,7 +225,7 @@ export default function AboutSection() {
                 <Icon name="fas fa-graduation-cap" /> KL University · CSE ·
                 Class of 2028
               </span>
-              <a href={profile.resume} download="Vamsi-Krishna-Resume.pdf">
+              <a href={profile.resume} download="vamsi sde core.pdf">
                 My résumé <Icon name="fas fa-arrow-down" />
               </a>
             </div>

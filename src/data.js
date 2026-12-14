@@ -6,7 +6,7 @@ export const profile = {
   linkedin: "https://linkedin.com/in/vamsi-krishna-gajjela-173477365",
   leetcode: "https://leetcode.com/u/kl2400030313/",
   codechef: "https://www.codechef.com/users/klu2400030313",
-  resume: "/vamsi-krishna-resume.pdf",
+  resume: "/vamsi-sde-core.pdf",
 };
 
 export const skills = [
