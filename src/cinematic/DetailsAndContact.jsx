@@ -36,7 +36,7 @@ export function Education() {
             <h3>Vamsi Krishna Gajjela</h3>
             <p>Computer Science & Engineering · KL University</p>
           </div>
-          <a href={profile.resume} download="vamsi sde core.pdf">
+          <a href={profile.resume} download="Vamsi_Krishna_Resume.pdf">
             View my academic story <Arrow diagonal />
           </a>
         </div>
@@ -253,7 +253,7 @@ export function Contact() {
             </a>
             <a
               href={profile.resume}
-              download="vamsi sde core.pdf"
+              download="Vamsi_Krishna_Resume.pdf"
               className="contact-action-card contact-action-resume"
             >
               <span className="contact-action-icon">
