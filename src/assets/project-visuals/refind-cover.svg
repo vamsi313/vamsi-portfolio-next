@@ -7,7 +7,7 @@
 <text x="94" y="348" fill="#edfff9" font-size="77" font-weight="700" letter-spacing="-3">Lost on campus.</text>
 <text x="94" y="443" fill="url(#mint)" font-size="77" font-weight="700" letter-spacing="-3">Found together.</text>
 <text x="100" y="510" fill="#a6c1c2" font-size="25">One place to report, discover</text><text x="100" y="549" fill="#a6c1c2" font-size="25">and reconnect with what matters.</text>
-<g transform="translate(100 610)"><rect width="206" height="58" rx="14" fill="url(#mint)"/><text x="28" y="37" fill="#0a2729" font-size="20" font-weight="700">Report an item</text><path d="M170 22v15m-7-7h14" stroke="#0a2729" stroke-width="2"/></g>
+<g transform="translate(100 610)"><rect width="206" height="58" rx="14" fill="url(#mint)"/><text x="28" y="37" fill="#0a2729" font-size="20" font-weight="700">Report an item</text></g>
 <text x="100" y="770" fill="#719e9e" font-size="18">REACT</text><circle cx="181" cy="764" r="3" fill="#6deac6"/><text x="205" y="770" fill="#719e9e" font-size="18">SPRING BOOT</text><circle cx="358" cy="764" r="3" fill="#6deac6"/><text x="382" y="770" fill="#719e9e" font-size="18">POSTGRESQL</text>
 <g transform="translate(820 148)" filter="url(#shadow)"><rect width="850" height="590" rx="25" fill="#101f29" stroke="#305057"/><path d="M0 71h850" stroke="#2c414c"/><circle cx="29" cy="35" r="5" fill="#6deac6"/><circle cx="48" cy="35" r="5" fill="#426463"/><circle cx="67" cy="35" r="5" fill="#426463"/><text x="334" y="43" fill="#8eabad" font-size="16">ReFind / Browse items</text>
 <text x="39" y="131" fill="#effff9" font-size="31" font-weight="700">A little help. A happy reunion.</text><text x="39" y="165" fill="#8caaaa" font-size="17">Search reports. Find a possible match. Reconnect.</text>
