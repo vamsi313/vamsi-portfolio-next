@@ -109,7 +109,7 @@ const details = {
   ],
   "Data Structures": [
     "A clearer way to reason about problems.",
-    "Practiced through 500+ LeetCode problems, including trees, graphs, and dynamic programming.",
+    "Practice across arrays, strings, two pointers, sliding window, heaps, stacks, queues, and recursion.",
   ],
   OOP: [
     "Give complex logic a useful structure.",

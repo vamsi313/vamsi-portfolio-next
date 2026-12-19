@@ -137,8 +137,8 @@ export function Education() {
             <span className="eyebrow">ONE PROBLEM AT A TIME</span>
             <h3>500+ ways to think a little deeper.</h3>
             <p>
-              Arrays, trees, graphs, dynamic programming—and the patience to
-              keep trying.
+              Arrays, strings, two pointers, sliding window, heaps, stacks,
+              queues, and recursion—and the patience to keep trying.
             </p>
           </div>
           <div className="coding-platforms">
