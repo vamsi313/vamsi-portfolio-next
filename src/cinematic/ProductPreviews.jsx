@@ -195,7 +195,7 @@ function ReviewPreview() {
 }
 
 export default function ProductPreview({ projectId }) {
-  if (["yatra-guard", "campusfind", "career-gateway", "quicklink"].includes(projectId)) {
+  if (["yatra-guard", "refind", "career-gateway", "quicklink"].includes(projectId)) {
     return <ProjectArtwork key={projectId} projectId={projectId} />;
   }
   const previews = {

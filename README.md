@@ -28,7 +28,7 @@ Production preview: http://127.0.0.1:4174/. Both local servers bind to localhost
 - GSAP introduction, scroll choreography, reading progress and four interactive skill worlds: Backend server stack, Frontend layered browser UI, AI neural mesh, and Foundations wireframe cube. Each has animated signals, orbital particles, pointer depth and selectable tools.
 - Five personal highlights include Content Creator with the owner-provided 5K+ Instagram following.
 - Seven projects with working React demonstrations, keyboard-navigable tabs, category filters and detailed case-study dialogs.
-- Japa Track university/period filters; YatraGuard destination/route layers; IQ++ logic challenge; CampusFind search/filters; Career Gateway learning directions; QuickLink local sample paths; ReviewShield workflow exploration.
+- Japa Track university/period filters; YatraGuard destination/route layers; IQ++ logic challenge; ReFind search/filters; Career Gateway learning directions; QuickLink local sample paths; ReviewShield workflow exploration.
 - Who am I biography with a developer identity card; Education retains the original portrait. Experience, certifications, coding profiles, resume view/download and a validated email-draft form are preserved.
 - Creative section for video editing, 2D and 3D animation, and @stories_by_bobby with 5K+ followers (provided by the owner).
 - Motion toggle, OS reduced-motion support, focus management, skip link and native modal dialogs. Hero and creative motion use CSS, without a WebGL dependency.

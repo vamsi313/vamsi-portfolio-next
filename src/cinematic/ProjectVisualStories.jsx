@@ -2,7 +2,7 @@ import React from "react";
 import { Arrow, Icon } from "../components/Primitives.jsx";
 import japaDashboard from "../assets/project-visuals/japa-dashboard.png";
 import yatraCover from "../assets/project-visuals/yatraguard-cover.png";
-import campusCover from "../assets/project-visuals/campusfind-cover.png";
+import refindCover from "../assets/project-visuals/refind-cover.svg";
 import careerCover from "../assets/project-visuals/career-gateway-cover.png";
 import quickLinkCover from "../assets/project-visuals/quicklink-cover.png";
 import "./project-visual-stories.css";
@@ -47,12 +47,12 @@ const projectArtwork = {
     accent: "#edbd51",
     alt: "YatraGuard concept artwork showing Tirumala, crowd-awareness ideas, alerts and a pilgrim mobile interface",
   },
-  campusfind: {
-    image: campusCover,
-    title: "CampusFind",
+  refind: {
+    image: refindCover,
+    title: "ReFind",
     caption: "Campus lost & found",
     accent: "#59e1be",
-    alt: "CampusFind project artwork with KL University, a student, and desktop and mobile lost-and-found interface concepts",
+    alt: "ReFind illustrated product cover: report lost items, browse found items and connect through possible matches",
   },
   "career-gateway": {
     image: careerCover,

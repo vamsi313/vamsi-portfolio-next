@@ -7,7 +7,7 @@ const order = [
   "iq-plus-plus",
   "japa-track",
   "yatra-guard",
-  "campusfind",
+  "refind",
   "career-gateway",
   "quicklink",
   "reviewshield",
@@ -31,7 +31,7 @@ const context = {
     "Telegram-first experience",
     "Logical thinking & coding",
   ],
-  campusfind: [
+  refind: [
     "EVERYDAY PROBLEMS",
     "Campus community",
     "Lost-and-found coordination",

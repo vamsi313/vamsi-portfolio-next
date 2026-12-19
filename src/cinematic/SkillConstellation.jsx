@@ -33,7 +33,7 @@ const details = {
   ],
   Java: [
     "The foundation beneath the interface.",
-    "Used across Spring Boot projects including CampusFind, Career Gateway, and QuickLink.",
+    "Used across Spring Boot projects including ReFind, Career Gateway, and QuickLink.",
   ],
   "Spring Boot": [
     "Turn a useful idea into an application.",
@@ -57,7 +57,7 @@ const details = {
   ],
   "React.js": [
     "The experience people actually touch.",
-    "Interactive interfaces across Japa Track, IQ++, CampusFind, and Career Gateway.",
+    "Interactive interfaces across Japa Track, IQ++, ReFind, and Career Gateway.",
   ],
   JavaScript: [
     "The language of the interaction.",

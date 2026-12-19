@@ -29,8 +29,8 @@ export const projects = [
     note: "A personal learning-platform project. Source repository is private.",
   },
   {
-    id: "campusfind",
-    title: "CampusFind",
+    id: "refind",
+    title: "ReFind",
     subtitle: "Lost on campus. Found together.",
     category: "Full stack",
     discipline: "Campus utility",
@@ -38,7 +38,7 @@ export const projects = [
     summary:
       "A campus lost-and-found platform that brings scattered student reports into one searchable place. Lost and found posts, rule-based matching, notifications, and ownership-confirmation workflows help students reconnect with their belongings.",
     technologies: ["React", "Spring Boot", "PostgreSQL", "JWT"],
-    live: "https://campusfind-vamsi313.onrender.com",
+    live: "https://refind-vamsi313.vercel.app",
     private: true,
     challenge:
       "Lost-and-found reports are easily scattered across messages and notice boards. Students need a searchable place to report items and find possible matches.",
